@@ -317,7 +317,8 @@ const databaseSkills = [
   'Supabase',
   'Google BigQuery',
   'Google Firestore',
-  'MongoDB (Atlas / Compass)'
+  'MongoDB (Atlas / Compass)',
+  'Neo4j (Cypher)'
 ]
 
 const analyticsTools = [
